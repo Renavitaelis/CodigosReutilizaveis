@@ -1,0 +1,5 @@
+print('Básicamenete, há quatro tipos de tipos primitivos')
+print('O primeiro que aprendemos fora >int<, que é o que você usa para por números inteiros;')
+print('O segundo fora >float<,  que serve para números com vírgula, que no SI é com pontos;')
+print('O terceiro foi >bool<, que serve para definir algo como verdadeiro ou falso >True<, >False<, lembrando que é sempre capitalizada')
+print('O quarto e ultimo é >str<, que é uma string, o comando >print<, vai normalmente "imprimir" uma string')

@@ -1,0 +1,8 @@
+print('Aprenderá aqui, sobre operadores aritméticos')
+print('"+-*/", saõ tão óbvios como parecem (soma, subtração, multiplicação e divisão, respectivamente')
+print('agora há também **, // e %')
+print('** significa "Exponenciação";\n // significa "Divisão Inteira";\n')
+print('% diferente do que se pensa, significa "Resto Da Divisão"')
+print('Na programação, eles funcionam tal como na vida real, usa-se o')
+print('PEMDAS, (Parentêses, Expoentes, Multiplicação, Divisão, Adição e Subtração), na ordem que se aparece')
+print('Da Direita para a Esquerda, "%" aparece junto ao "MD"')
